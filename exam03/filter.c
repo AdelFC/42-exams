@@ -46,6 +46,7 @@ char *ft_filter(char *src, char *target)
 			target_i = 0;
 		}
 	}
+	return (NULL);
 }
 
 char *read_stdin(void)
